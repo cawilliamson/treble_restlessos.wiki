@@ -21,7 +21,7 @@ Check your device with [Treble Info](https://gitlab.com/TrebleInfo/TrebleInfo/-/
 
 Both A-only and A/B devices are supported. If any other requirement is not met, RestlessOS will most likely not boot on your device.
 
-A recent device with having vendor and firmware updates will be always recommended.
+A newer device with still vendor and firmware updates will be always recommended.
 
 ## Try it with DSU first
 
