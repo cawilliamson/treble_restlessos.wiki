@@ -4,6 +4,7 @@ GitHub issues are only for bugs. Don't open an issue for questions, installation
 
 - Attach logs as files. Don't paste long logs into the issue text or the chat.
 - Only logs from a real installation are accepted, not from DSU.
+- Issues from a modified system image (repacked, debloated or otherwise changed) are not accepted. Reproduce the issue on an unmodified build first.
 - Don't open a new issue for every build that doesn't work. Update your existing issue with the builds you tried and what happened on each.
 - If you can't get usable logs on a release build, flash a debug build from https://build.chrisaw.io and reproduce the issue there.
 
