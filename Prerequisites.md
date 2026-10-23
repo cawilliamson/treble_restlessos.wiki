@@ -21,6 +21,8 @@ Check your device with [Treble Info](https://gitlab.com/TrebleInfo/TrebleInfo/-/
 
 Both A-only and A/B devices are supported. If any other requirement is not met, RestlessOS will most likely not boot on your device.
 
+A recent device with having vendor and firmware updates will be always recommended.
+
 ## Try it with DSU first
 
 [DSU Sideloader](https://github.com/dingdang66686/DSU-Sideloader/releases/tag/v2.03-dingdang66686) boots a GSI temporarily without touching your partitions. If it fails, your current ROM stays as it is.
