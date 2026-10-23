@@ -6,7 +6,7 @@ No. RestlessOS is an unofficial GSI based on GrapheneOS. It replaces only the sy
 
 No. GrapheneOS's security model depends on hardware, firmware, bootloader and kernel it controls. On a GSI these come from your vendor and are outside the project's control, and hardware-backed attestation doesn't work. RestlessOS is hardened, but it makes no security guarantees.
 
-We highly recommend keep updated your firmware and vendor with its latest release available and by extension keep updated your RestlessOS system.
+We highly recommend keep updated your firmware and vendor with its latest release available and by extension keep updated your RestlessOS system as soon a new build is available.
 
 ## Is my device supported?
 
