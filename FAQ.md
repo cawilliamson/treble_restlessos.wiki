@@ -6,6 +6,8 @@ No. RestlessOS is an unofficial GSI based on GrapheneOS. It replaces only the sy
 
 No. GrapheneOS's security model depends on hardware, firmware, bootloader and kernel it controls. On a GSI these come from your vendor and are outside the project's control, and hardware-backed attestation doesn't work. RestlessOS is hardened, but it makes no security guarantees.
 
+We highly recommend keep updated your firmware and vendor with its latest release available and by extension keep updated your RestlessOS system.
+
 ## Is my device supported?
 
 There is no device list. Any device that meets the [Prerequisites](Prerequisites) can try it. Test it with DSU first, or check the Telegram group for reports from the same device.
@@ -17,6 +19,8 @@ The ext4 image works everywhere. The EROFS image is smaller but needs kernel sup
 ## Is there a browser?
 
 The image ships no browser. Open the **Apps** store, it lists Vanadium on its front page and keeps it updated. Any other browser works too.
+
+Iron Fox is available through Acresscent which can also be downloaded from App Store.
 
 ## Can I use Google apps?
 
