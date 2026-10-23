@@ -15,6 +15,7 @@ Each build ships two images of the same system:
 | `RestlessOS-arm64-ab-<version>-erofs.img.xz` | EROFS, smaller |
 
 The EROFS image only boots on kernels with EROFS support. EROFS is part of the mainline Linux kernel since 5.4 (in staging since 4.19), and Google's GKI kernels (5.10 and newer) have it enabled. Older 4.x vendor kernels usually don't have it unless the vendor backported it. If you're not sure, use the ext4 image.
+Using EROFS in supported systems will give better performance.
 
 Check your kernel with:
 
