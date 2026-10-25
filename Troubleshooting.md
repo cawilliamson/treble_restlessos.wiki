@@ -21,3 +21,24 @@ Some MediaTek devices on kernel 4.14 / 4.19 ship a vendor kernel patch that brea
 This can't be fixed from the GSI, the bug is in the vendor kernel. Patch the kernel with [mtk-bpf-patcher](https://github.com/R0rt1z2/mtk-bpf-patcher) by R0rt1z2. There is also an [APK version](https://xdaforums.com/attachments/mtk-bpf-patcher-release-apk.6238876/) that patches on-device, untested by us. More details in the [XDA thread](https://xdaforums.com/t/mtk-4-14-kernel-bpf-patching.4717277/) and the [README](https://github.com/cawilliamson/treble_restlessos#mediatek-bpf-bug-kernel-414--419).
 
 Back up your boot image before patching, see [Backing up your device](Backing-up-your-device).
+
+## Fixing VoLTE in Exynos and MTK devices
+
+Some Exynos or Mediatek devices can get VoLTE with "Alternative FlossIMS", an alternative build of phh FlossIMS which was forked and updated with new fixes and patches. You need build `17.0.0-202610101859` or newer.
+
+How to enable it:
+1. Open `Settings > System > TrebleApp > IMS Features`
+2. Tap "`Install IMS APK for phh FlossIMS`"
+3. Select "`Alternative FlossIMS`"
+4. Done. Wait a few seconds and if it doesn't apply fully, reboot your phone.
+
+# Problems or wanting support? 
+
+Report them on GitHub, with the right logs:
+•https://github.com/clangsdorff/ims/issues
+```
+logcat -b all -d > /sdcard/imslog.txt
+logcat -b all -d -v threadtime > /sdcard/imslogtt.txt           
+logcat -b radio /sdcard/imglogrd.txt
+``` 
+It is possible to add support for more devices in the meantime: If VoLTE not working, for more devices just sharing logs is enough and helping the contributor with testing.
