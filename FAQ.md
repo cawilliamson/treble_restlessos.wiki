@@ -15,10 +15,11 @@ There is no device list. Any device that meets the [Prerequisites](Prerequisites
 ## Should I use RestlessOS?
 
 RestlessOS is a TrebleDroid GSI for devices that GrapheneOS doesn't support. It is not a replacement for GrapheneOS where GrapheneOS is available.
-You probably shouldn't use it if:
+### You probably shouldn't use it if:
 >- Your device officially supports GrapheneOS. Install upstream GrapheneOS instead (https://grapheneos.org).
 >- Not having the full GrapheneOS security model is unacceptable for you. A GSI can't provide it and you must get a GrapheneOS's supported device.
-It makes sense if:
+
+### It makes sense if:
 >- Your device isn't supported by GrapheneOS and you want a hardened, privacy-respecting system image anyway, knowing its limits.
 >- You want to experiment with it.
 >- You want to contribute to the project for make it better and give support to more devices!
