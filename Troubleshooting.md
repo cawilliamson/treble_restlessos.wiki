@@ -34,9 +34,10 @@ How to enable it:
 
 >If you don't want to use it anymore, it can be uninstalled through app settings.
 
-### Problems or wanting support? 
+### Problems with Alternative FlossIMS or wanting support for your device? 
 
-Report them on GitHub, with the right logs:
+If you find bugs or calls/SMS/VoLTE aren't working, please report these issues on GitHub, with the right logs:
+
 •https://github.com/clangsdorff/ims/issues
 ```
 logcat -b all -d > /sdcard/imslog.txt
