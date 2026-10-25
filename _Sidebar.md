@@ -16,5 +16,5 @@
 - [Troubleshooting](Troubleshooting)
 
 **Community**
--[Official Communication](Official-Communication)
+- [Official Communication](Official-Communication)
 - [Branding and wallpapers](Branding-and-wallpapers)
