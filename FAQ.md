@@ -12,7 +12,7 @@ We highly recommend keep updated your firmware and vendor with its latest releas
 
 There is no device list. Any device that meets the [Prerequisites](Prerequisites) can try it. Test it with DSU first, or check the Telegram group for reports from the same device.
 
-##Should I use RestlessOS?
+## Should I use RestlessOS?
 
 RestlessOS is a TrebleDroid GSI for devices that GrapheneOS doesn't support. It is not a replacement for GrapheneOS where GrapheneOS is available.
 You probably shouldn't use it if:
