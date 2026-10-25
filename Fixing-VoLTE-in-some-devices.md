@@ -1,4 +1,4 @@
-Some Exynos or Mediatek devices can get VoLTE with "Alternative FlossIMS", an alternative build of phh FlossIMS forked for RestlessOS. You need build `17.0.0-202610101859` or newer.
+Some Exynos or Mediatek devices can get VoLTE with "Alternative FlossIMS", an alternative build of phh FlossIMS which was forked and updated with new fixes and patches. You need build `17.0.0-202610101859` or newer.
 
 How to enable it:
 1. Open `Settings > System > TrebleApp > IMS Features`
