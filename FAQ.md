@@ -12,6 +12,21 @@ We highly recommend keep updated your firmware and vendor with its latest releas
 
 There is no device list. Any device that meets the [Prerequisites](Prerequisites) can try it. Test it with DSU first, or check the Telegram group for reports from the same device.
 
+##Should I use RestlessOS?
+
+RestlessOS is a TrebleDroid GSI for devices that GrapheneOS doesn't support. It is not a replacement for GrapheneOS where GrapheneOS is available.
+You probably shouldn't use it if:
+>- Your device officially supports GrapheneOS. Install upstream GrapheneOS instead (https://grapheneos.org).
+>- Not having the full GrapheneOS security model is unacceptable for you. A GSI can't provide it and you must get a GrapheneOS's supported device.
+It makes sense if:
+>- Your device isn't supported by GrapheneOS and you want a hardened, privacy-respecting system image anyway, knowing its limits.
+>- You want to experiment with it.
+>- You want to contribute to the project for make it better and give support to more devices!
+
+How does it compare to LineageOS?
+RestlessOS's system image is more hardened than LineageOS or other AOSP-based ROMs, because it inherits GrapheneOS's userspace. So even if that its positive, its not a guarantee: the vendor kernel and firmware stay outside our control and unaudited. 
+>Keep updated your device's vendor and firmware at its latest release possible.
+
 ## Which file should I download?
 
 The ext4 image works everywhere. The EROFS image is smaller but needs kernel support. See [Downloads](Downloads).
