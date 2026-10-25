@@ -9,7 +9,7 @@ How to enable it:
 # Problems or wanting support? 
 
 Report them on GitHub, with the right logs:
-• https://github.com/clangsdorff/ims/issues
+•https://github.com/clangsdorff/ims/issues
 ```
 logcat -b all -d > /sdcard/imslog.txt
 logcat -b all -d -v threadtime > /sdcard/imslogtt.txt           
