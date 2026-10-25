@@ -24,7 +24,7 @@ RestlessOS is a TrebleDroid GSI for devices that GrapheneOS doesn't support. It 
 >- You want to experiment with it.
 >- You want to contribute to the project for make it better and give support to more devices!
 
-How does it compare to LineageOS?
+### How does it compare to LineageOS?
 RestlessOS's system image is more hardened than LineageOS or other AOSP-based ROMs, because it inherits GrapheneOS's userspace. So even if that its positive, its not a guarantee: the vendor kernel and firmware stay outside our control and unaudited. 
 >Keep updated your device's vendor and firmware at its latest release possible.
 
