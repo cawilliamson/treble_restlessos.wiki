@@ -32,7 +32,7 @@ How to enable it:
 3. Select "`Alternative FlossIMS`"
 4. Done. Wait a few seconds and if it doesn't apply fully, reboot your phone.
 
->If you don't want to use it anymore, it can be uninstalled through app settings.
+>If you don't want to use it anymore, it can be uninstalled through Settings > Apps > See all apps.
 
 ### Problems with Alternative FlossIMS or wanting support for your device? 
 
@@ -41,7 +41,7 @@ If you find bugs or calls/SMS/VoLTE aren't working, please report these issues o
 •https://github.com/clangsdorff/ims/issues
 ```
 logcat -b all -d > /sdcard/imslog.txt
-logcat -b all -d -v threadtime > /sdcard/imslogtt.txt           
-logcat -b radio /sdcard/imglogrd.txt
+logcat -b all -d -v threadtime > /sdcard/imsverbose.txt           
+logcat -b radio /sdcard/imsradio.txt
 ``` 
 It is possible to add support for more devices in the meantime: If VoLTE not working, for more devices just sharing logs is enough and helping the contributor with testing.
