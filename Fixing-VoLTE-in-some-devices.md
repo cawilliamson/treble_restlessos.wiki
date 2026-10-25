@@ -12,6 +12,7 @@ Report them on GitHub, with the right logs:
 • https://github.com/clangsdorff/ims/issues
 ```
 logcat -b all -d > /sdcard/imslog.txt
-logcat -b all -d -v threadtime > /sdcard/imslogtt.txt           logcat -b radio /sdcard/imglogrd.txt
+logcat -b all -d -v threadtime > /sdcard/imslogtt.txt           
+logcat -b radio /sdcard/imglogrd.txt
 ``` 
 It is possible to add support for more devices in the meantime: If VoLTE not working, for more devices just sharing logs is enough and helping the contributor with testing.
