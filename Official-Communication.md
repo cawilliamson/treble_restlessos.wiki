@@ -2,4 +2,4 @@ Official statements from the maintainers are only published in two places: the [
 
 Other spaces are welcome to discuss the project, but what is said there does not represent an official position of the maintainers.
 
->Mirroring the Telegram channel to a >Discord server is currently being >evaluated. If it goes ahead, this page >will be updated with the details.
+>Mirroring the Telegram channel to a Discord server is currently being evaluated. If it goes ahead, this page will be updated with the details.
