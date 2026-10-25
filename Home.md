@@ -21,5 +21,6 @@ RestlessOS is an unofficial, unaffiliated fork of [GrapheneOS](https://grapheneo
 
 ## Community
 
+- [Official Communication](Official-Communication)
 - Telegram: https://t.me/restlessos
 - [Branding and wallpapers](Branding-and-wallpapers)
