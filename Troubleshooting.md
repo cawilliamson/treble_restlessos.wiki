@@ -32,7 +32,7 @@ How to enable it:
 3. Select "`Alternative FlossIMS`"
 4. Done. Wait a few seconds and if it doesn't apply fully, reboot your phone.
 
-# Problems or wanting support? 
+### Problems or wanting support? 
 
 Report them on GitHub, with the right logs:
 •https://github.com/clangsdorff/ims/issues
