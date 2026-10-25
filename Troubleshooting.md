@@ -32,6 +32,8 @@ How to enable it:
 3. Select "`Alternative FlossIMS`"
 4. Done. Wait a few seconds and if it doesn't apply fully, reboot your phone.
 
+>If you don't want to use it anymore, it can be uninstalled through app settings.
+
 ### Problems or wanting support? 
 
 Report them on GitHub, with the right logs:
