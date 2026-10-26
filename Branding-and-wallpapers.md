@@ -1,6 +1,6 @@
 ## Branding
 
-Logo, banners and boot animation by [@Ziednaga](https://github.com/Ziednaga):
+Logo, banners, boot animation and artwork by [@Ziednaga](https://github.com/Ziednaga):
 https://github.com/Ziednaga/treble_restlessos_branding_stuff
 
 Read the [license](https://github.com/Ziednaga/treble_restlessos_branding_stuff/blob/main/LICENSE.md) before using them.
