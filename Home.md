@@ -1,3 +1,5 @@
+![RestlessOS Logo A](https://github.com/Ziednaga/treble_restlessos_branding_stuff/blob/main/Branding/LogoElements/RestlessOS-Logo-A.png)
+
 Welcome to the RestlessOS wiki.
 
 RestlessOS is an unofficial, unaffiliated fork of [GrapheneOS](https://grapheneos.org) packaged as a Generic System Image (GSI) for Project Treble devices. Read the [README](https://github.com/cawilliamson/treble_restlessos#readme) for what is and isn't included compared to GrapheneOS.
