@@ -12,3 +12,5 @@ RestlessOS is a GSI built on GrapheneOS with [TrebleDroid](https://github.com/Tr
 **R**est**L**ess**OS**. "ROS" is commonly used for RisingOS, so RLOS is the short name for RestlessOS.
 
 >Also because our "L" character in our logo is quite big, so why not?
+
+![RestlessOS Logo](https://github.com/Ziednaga/treble_restlessos_branding_stuff/blob/main/Branding/LogoElements/RestlessOS-A-HQ-NO.webp)
