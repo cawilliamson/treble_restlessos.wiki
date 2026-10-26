@@ -13,4 +13,4 @@ RestlessOS is a GSI built on GrapheneOS with [TrebleDroid](https://github.com/Tr
 
 >Also because our "L" character in our logo is quite big, so why not?
 
-![RestlessOS Logo](https://github.com/Ziednaga/treble_restlessos_branding_stuff/blob/main/Branding/LogoElements/RestlessOS-A-HQ-NO.webp)
+![RestlessOS Logo](https://github.com/Ziednaga/treble_restlessos_branding_stuff/blob/main/GitElements/Wiki/RestlessOS-Wiki-AB1.webp)
