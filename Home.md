@@ -1,4 +1,4 @@
-![RestlessOS Logo A](https://github.com/Ziednaga/treble_restlessos_branding_stuff/blob/main/Branding/LogoElements/RestlessOS-Logo-A.png)
+![RestlessOS Logo A](https://github.com/Ziednaga/treble_restlessos_branding_stuff/blob/main/GitElements/Wiki/RestlessOS-Wiki-AB.webp)
 
 Welcome to the RestlessOS wiki.
 
