@@ -16,7 +16,7 @@ Check your device with [Treble Info](https://gitlab.com/TrebleInfo/TrebleInfo/-/
 | Dynamic partitions | Yes |
 | System-as-root | Yes |
 | Manifest location | Modern |
-| VNDK version | 29 or newer (Android 10+ vendor) |
+| VNDK version | Minimum 29 (Android 10+ vendor) - Recommended 31+ (Android 12+ vendor) |
 | VNDK Lite | No |
 
 Both A-only and A/B devices are supported. If any other requirement is not met, RestlessOS will most likely not boot on your device.
