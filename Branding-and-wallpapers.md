@@ -12,4 +12,7 @@ https://github.com/Ziednaga/treble_restlessos_wallpapers_stuff
 
 Licensed under CC BY-NC 4.0: free to use, not for sale.
 
+We love making and adding wallpapes!
+
 To contribute your own, see the [contributing guide](https://github.com/Ziednaga/treble_restlessos_wallpapers_stuff/blob/main/CONTRIBUTING.md).
+
