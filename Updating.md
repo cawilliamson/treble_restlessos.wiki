@@ -1,4 +1,4 @@
-There is no built-in OTA updater. A GSI has to support too many devices and vendor implementations for that, so updates are flashed manually over the existing installation (dirty flash).
+By the moment there is no built-in OTA updater. A GSI has to support too many devices and vendor implementations for that, so updates are flashed manually over the existing installation (dirty flash).
 
 - Back up your data before updating.
 - Keep the previous RestlessOS image, so you can go back if the new one doesn't boot.
