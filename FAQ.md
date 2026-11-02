@@ -46,6 +46,8 @@ Sandboxed Google Play can be installed from the **Apps** store, as on GrapheneOS
 
 Yes. Add the [microG F-Droid repository](https://microg.org/fdroid/repo?fingerprint=9BD06727E62796C0130EB6DAB39B73157451582CBD138E86C468ACC395D14165) to F-Droid and install **microG Services** and **microG Companion** from it. Signature spoofing for microG is built in and the installer accepts microG-signed packages, so no module or patch is needed.
 
+Push notifications work with microG on build `17.0.0-202611021750` or newer.
+
 microG and sandboxed Google Play use the same package names, install only one of them. If notifications stop working after switching or restoring data, see [Troubleshooting](Troubleshooting#no-push-notifications-after-a-restore).
 
 ## Why don't banking apps or Play Integrity work?

@@ -1,6 +1,6 @@
 ## 5G not available
 
-1. Open **Settings > Treble Settings > Misc features** and enable **Force Display 5G network**.
+1. Open **Settings > System > TrebleApp > Misc features** and enable **Force Display 5G network**.
 2. Dial `*#*#4636#*#*`, open **Phone information** and set the preferred network type to `NR/LTE/WCDMA` (NR is 5G).
 3. Turn mobile data off and on again.
 
@@ -8,7 +8,9 @@ The network settings will keep showing LTE as the preferred network type. Leave 
 
 ## No push notifications after a restore
 
-After restoring app data or reinstalling Google Play services / microG, apps can keep a stale push registration and stop receiving notifications. Run this in a root shell (`adb root` on a debug build, or `su`) to clear it and force-stop every user app, so they register again on next launch:
+After restoring app data or switching between Google Play services and microG, apps can keep a stale push registration and stop receiving notifications. On build `17.0.0-202611021750` or newer, open `Settings > System > TrebleApp > Misc features` and tap "`Re-register apps for notifications`". Apps are stopped, open each one once to get notifications again.
+
+On older builds, run this in a root shell (`adb root` on a debug build, or `su`):
 
 ```sh
 pm list packages -3 | cut -d: -f2 | xargs -n 1 -P$(nproc) sh -c 'rm -f /data/data/$1/shared_prefs/com.google.android.gms.appid.xml && am force-stop $1' _
@@ -45,3 +47,16 @@ logcat -b all -d -v threadtime > /sdcard/imsverbose.txt
 logcat -b radio /sdcard/imsradio.txt
 ``` 
 It is possible to add support for more devices in the meantime: If VoLTE not working, for more devices just sharing logs is enough and helping the contributor with testing.
+
+### AOSP IMS stack
+
+RestlessOS ships the AOSP IMS stack (`com.android.imsstack`), an alternative to FlossIMS that only needs the standard radio HALs. It's experimental and disabled by default. You need build `17.0.0-202611021750` or newer.
+
+How to enable it:
+1. Open `Settings > System > TrebleApp > IMS Features`
+2. Turn on "`Use the AOSP IMS stack`"
+3. Reboot your phone.
+
+When enabled, it takes priority over any installed IMS APK. Turn it off and reboot to go back to FlossIMS.
+
+If calls/SMS/VoLTE don't work with it, report on [GitHub](https://github.com/cawilliamson/treble_restlessos/issues) with the logs from [Reporting issues and logs](Reporting-issues-and-logs).
