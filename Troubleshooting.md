@@ -57,6 +57,12 @@ How to enable it:
 2. Turn on "`Use the AOSP IMS stack`"
 3. Reboot your phone.
 
+If VoLTE doesn't show up after the reboot, your carrier config probably leaves it off. GSIs don't ship carrier IMS profiles, so the AOSP IMS stack doesn't register on many carriers until you force it:
+1. Open `Settings > Network & internet > SIMs > (your SIM) > Carrier settings overrides`
+2. Set "`VoLTE / Vo4G availability`" to "`Forced available`"
+3. For VoWiFi, also set "`Wi-Fi calling availability`" to "`Forced available`"
+4. Turn on "`Enable overrides`"
+
 When enabled, it takes priority over any installed IMS APK. Turn it off and reboot to go back to FlossIMS.
 
 If calls/SMS/VoLTE don't work with it, report on [GitHub](https://github.com/cawilliamson/treble_restlessos/issues) with the logs from [Reporting issues and logs](Reporting-issues-and-logs).
