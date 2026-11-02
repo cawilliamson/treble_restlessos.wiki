@@ -26,7 +26,7 @@ These need root. On a debug build, run `adb root` first. In TWRP/OrangeFox, `adb
 ```sh
 adb shell dmesg > dmesg.txt
 adb pull /sys/fs/pstore
-adb shell cat /proc/last_kmsg > last_kmsg.txt
+adb pull /proc/last_kmsg
 ```
 
 ## Advanced logs
@@ -36,7 +36,7 @@ Only grab these when they fit your issue or when you're asked for them.
 Random reboots or soft reboots:
 
 ```sh
-adb shell cat /proc/sec_log > sec_log.txt              # Samsung only
+adb pull /proc/sec_log # Samsung only
 adb pull /sys/fs/pstore
 adb shell dumpsys dropbox --print SYSTEM_RESTART > dropbox_restart.txt
 adb shell dumpsys dropbox --print system_server_crash > dropbox_crash.txt
