@@ -101,6 +101,6 @@ Some devices have problems with Bluetooth: it crashes, doesn't turn on, or calls
 5. Test Bluetooth again after changing each option, and reboot your phone if the change doesn't seem to apply. Change one option at a time, so you know which one fixed it.
 
 For Bluetooth headsets or headphones:
-Try also enabling this option in `Settings > System > TrebleApp > Misc features > Use alternate way to headsets`.
+Try also enabling this option in `Settings > System > TrebleApp > Misc features > Use alternate way to detect headsets`.
 
 If none of these work, report it on [GitHub](https://github.com/cawilliamson/treble_restlessos/issues) with the logs from [Reporting issues and logs](Reporting-issues-and-logs).
