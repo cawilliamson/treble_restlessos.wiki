@@ -45,6 +45,9 @@ If you find bugs or calls/SMS/VoLTE aren't working, please report these issues o
 logcat -b all -d > /sdcard/imslog.txt
 logcat -b all -d -v threadtime > /sdcard/imsverbose.txt           
 logcat -b radio > /sdcard/imsradio.txt
+
+#This command bellow requires to perform a call meanwhile its running:
+logcat -b all -v threadtime > call.txt
 ``` 
 It is possible to add support for more devices in the meantime: If VoLTE not working, for more devices just sharing logs is enough and helping the contributor with testing.
 
