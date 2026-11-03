@@ -87,3 +87,17 @@ For all of this options the values recommended are at least `30` for `start` pad
 Once this changes are performed you must reboot your device in order to apply the wanted values.
 
 User can set `0` as value if it wants to revert the previous changes. 
+
+# Bluetooth
+
+## Bluetooth not working or crashing
+
+Some devices have problems with Bluetooth: it crashes, doesn't turn on, or calls and media audio fail over Bluetooth devices. Try these options in `Settings > System > TrebleApp > Misc features > Bluetooth`:
+
+1. Try enabling **Disable LE APCF Extended features**. This fixes Bluetooth crashing on some devices.
+2. Enable **Use System Wide BT HAL** if calls or media audio don't work over Bluetooth.
+3. Open **Bluetooth workarounds** and select the one that matches your device's chipset or brand: `Mediatek` for MediaTek devices, `Huawei` for Huawei devices. Leave it on `None` otherwise.
+4. If you still have audio issues, try changing **Set eSCO transport unit size**. The available values are `0` (default), `8`, `16`, `24` and `32`. There is no recommended value: the one that works depends on each device, so you have to find the proper one for yours by trying them one at a time, starting from the default.
+5. Test Bluetooth again after changing each option, and reboot your phone if the change doesn't seem to apply. Change one option at a time, so you know which one fixed it.
+
+If none of these work, report it on [GitHub](https://github.com/cawilliamson/treble_restlessos/issues) with the logs from [Reporting issues and logs](Reporting-issues-and-logs).
