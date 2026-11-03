@@ -20,6 +20,7 @@ adb bugreport bugreport.zip
 ```
 ## Telephony logs
 
+When you find issues related to calls, type of connection, SMS or mobile data run this next commands bellow:
 ```
 adb shell logcat -b all -d > /sdcard/imslog.txt
 adb shell logcat -b all -d -v threadtime > /sdcard/imsverbose.txt           
