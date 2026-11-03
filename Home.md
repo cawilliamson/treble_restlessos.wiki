@@ -17,9 +17,9 @@ RestlessOS is an unofficial, unaffiliated fork of [GrapheneOS](https://grapheneo
 ## Help
 
 - [FAQ](FAQ)
+- [Troubleshooting](Troubleshooting)
 - [Reporting issues and logs](Reporting-issues-and-logs)
 - [SELinux permissive for debugging](SELinux-permissive-for-debugging)
-- [Troubleshooting](Troubleshooting)
 
 ## Community
 
