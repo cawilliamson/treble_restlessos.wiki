@@ -18,6 +18,16 @@ These work on any build, no root needed. Reproduce the issue first, then run:
 adb logcat -b all -d > logcat.txt
 adb bugreport bugreport.zip
 ```
+## Telephony logs
+
+```
+adb shell logcat -b all -d > /sdcard/imslog.txt
+adb shell logcat -b all -d -v threadtime > /sdcard/imsverbose.txt           
+adb shell logcat -b radio > /sdcard/imsradio.txt
+
+#This command bellow requires to perform a call while its running:
+adb shell logcat -b all -v threadtime > call.txt
+```
 
 ## Kernel and early boot logs
 
