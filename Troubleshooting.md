@@ -82,7 +82,7 @@ By default RestlessOS ships a status bar and quick settings padding values to `0
 
 2. Set in the `start` or `end` padding related options a higher value than `0` 
 
-For all of this options the values recommended are at least `30` for `start` padding and `2` for `end` padding.
+For all of this options the values recommended are at least `30` for `start` padding and `2` for `end` padding. Each device has it's own screen diameter so the user must find the proper values for its device. 
 
 Once this changes are performed you must reboot your device in order to apply the wanted values.
 
