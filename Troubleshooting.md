@@ -71,3 +71,19 @@ If VoLTE doesn't show up after the reboot, your carrier config probably leaves i
 When enabled, it takes priority over any installed IMS APK. Turn it off and reboot to go back to FlossIMS.
 
 If calls/SMS/VoLTE don't work with it, report on [GitHub](https://github.com/cawilliamson/treble_restlessos/issues) with the logs from [Reporting issues and logs](Reporting-issues-and-logs).
+
+# Padding
+
+## Status bar
+
+By default RestlessOS ships a status bar and quick settings padding values to `0`, if you (for example) find the status bar clock or battery icons being covered by the screen borders you can increase the `start` & `end` padding values in this way:
+
+1. Open `Settings > System > TrebleDroid Settings > Misc Features > User Interface`
+
+2. Set in the `start` or `end` padding related options a higher value than `0` 
+
+For all of this options the values recommended are at least `30` for `start` padding and `2` for `end` padding.
+
+Once this changes are performed you must reboot your device in order to apply the wanted values.
+
+User can set `0` as value if it wants to revert the previous changes. 
