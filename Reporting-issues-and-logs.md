@@ -47,7 +47,8 @@ Only grab these when they fit your issue or when you're asked for them.
 Random reboots or soft reboots:
 
 ```sh
-adb pull /proc/sec_log # Samsung only
+adb pull /proc/last_kmsg
+adb pull /proc/sec_log
 adb pull /sys/fs/pstore
 adb shell dumpsys dropbox --print SYSTEM_RESTART > dropbox_restart.txt
 adb shell dumpsys dropbox --print system_server_crash > dropbox_crash.txt
