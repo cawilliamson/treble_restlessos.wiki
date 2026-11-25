@@ -1,5 +1,3 @@
-# IMS 
-
 ## 5G not available
 
 1. Open **Settings > System > TrebleApp > Misc features** and enable **Force Display 5G network**.
