@@ -16,18 +16,66 @@ These work on any build, no root needed. Reproduce the issue first, then run:
 
 ```sh
 adb logcat -b all -d > logcat.txt
-adb bugreport bugreport.zip
+adb shell getprop > getprop.txt
+adb shell dumpsys -l > services.txt
+adb shell lshal > lshal.txt
 ```
+
+## Issue-specific logs
+
+Add the ones that fit your issue.
+
+Audio:
+
+```sh
+adb shell dumpsys media.audio_flinger > audio_flinger.txt
+adb shell dumpsys media.audio_policy > audio_policy.txt
+```
+
+Camera:
+
+```sh
+adb shell dumpsys media.camera > camera.txt
+```
+
+Display and brightness:
+
+```sh
+adb shell dumpsys SurfaceFlinger > surfaceflinger.txt
+adb shell dumpsys display > display.txt
+```
+
+Sensors:
+
+```sh
+adb shell dumpsys sensorservice > sensors.txt
+```
+
+Vibration:
+
+```sh
+adb shell dumpsys vibrator_manager > vibrator.txt
+```
+
+Battery and charging:
+
+```sh
+adb shell dumpsys battery > battery.txt
+```
+
 ## Telephony logs
 
-When you find issues related to calls, type of connection, SMS or mobile data run this next commands bellow:
-```
-adb shell logcat -b all -d > /sdcard/imslog.txt
-adb shell logcat -b all -d -v threadtime > /sdcard/imsverbose.txt           
-adb shell logcat -b radio > /sdcard/imsradio.txt
+For issues with calls, SMS, mobile data or the connection type, also run:
 
-#This command bellow requires to perform a call while its running:
-adb shell logcat -b all -v threadtime > call.txt
+```sh
+adb logcat -b all -d -v threadtime > logcat_threadtime.txt
+adb logcat -b radio -d > radio.txt
+```
+
+To log a call, start this command, make the call, then stop it with Ctrl+C:
+
+```sh
+adb logcat -b all -v threadtime > call.txt
 ```
 
 ## Kernel and early boot logs
